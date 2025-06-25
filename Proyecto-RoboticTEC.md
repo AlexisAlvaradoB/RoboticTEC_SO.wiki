@@ -1,5 +1,12 @@
-# Estudiantes
+**Estudiantes:**
 
-## Luis Alexis Alvarado Barrantes
+Luis Alexis Alvarado Barrantes
+Isaac Roberto Solís Sandí
 
-## Isaac Roberto Solís Sandpi
+**Profesor: **
+
+Leonardo Andrés Araya Martínez
+
+**Curso:**
+
+Principios de Sistemas Operativos
