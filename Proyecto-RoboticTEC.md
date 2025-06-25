@@ -3,7 +3,7 @@
 Luis Alexis Alvarado Barrantes
 Isaac Roberto Solís Sandí
 
-**Profesor: **
+**Profesor:**
 
 Leonardo Andrés Araya Martínez
 
