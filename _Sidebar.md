@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/AlexisAlvaradoB/RoboticTEC_SO/wiki)
 
-**Introducción**
+**[Introducción](https://github.com/AlexisAlvaradoB/RoboticTEC_SO/wiki/Introducci%C3%B3n)**
 
 **Ambiente de Desarrollo**
 
